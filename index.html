@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b24"><meta name="description" content="Discover quality fabrics and clothing at Alkareem Matching Centre, Fateh Pur.">
+<title>Alkareem Matching Centre | Quality Fabrics & Clothing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Quality fabrics • Personal service • Order directly on WhatsApp</div>
+<header class="site-header">
+<a class="brand" href="#"><span class="brand-mark">AK</span><span><strong>ALKAREEM</strong><small>MATCHING CENTRE</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<nav id="mainNav"><a href="#shop">Shop</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+<button class="cart-button" id="cartOpen">Bag <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy"><span class="eyebrow">WELCOME TO ALKAREEM</span><h1>Find your perfect<br><em>fabric & style.</em></h1><p>Explore our collection of quality clothing and fabrics, carefully selected for your everyday style and special moments.</p><a class="button button-light" href="#shop">Explore collection <span>↗</span></a></div>
+<div class="hero-art"><div class="hero-note"><span>THE ART OF</span><strong>GOOD<br>STYLE.</strong><small>ALKAREEM MATCHING CENTRE</small></div><div class="fabric fabric-one"></div><div class="fabric fabric-two"></div><div class="fabric fabric-three"></div></div>
+</section>
+<section class="trust-strip"><span>✦ Carefully selected quality</span><span>✦ Friendly local service</span><span>✦ Easy WhatsApp ordering</span></section>
+<section class="shop-section" id="shop">
+<div class="section-heading"><div><span class="eyebrow">OUR COLLECTION</span><h2>Shop the collection</h2></div><p>Find something made for you.</p></div>
+<div class="shop-tools"><div class="category-list" id="categories"><button class="category active" data-category="All">All items</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..."></label></div>
+<div class="product-grid" id="productGrid"><div class="loading">Loading collection...</div></div>
+</section>
+<section class="about-section" id="about"><div class="about-symbol">AK</div><div><span class="eyebrow">OUR STORY</span><h2>Good fabric.<br><em>Good feeling.</em></h2><p>Welcome to Alkareem Matching Centre. We are here to help you find the right fabric and clothing with friendly, personal service in the heart of Fateh Pur.</p><a href="#contact" class="text-link">Visit our store ↗</a></div></section>
+<section class="contact-section" id="contact"><div><span class="eyebrow">COME SAY HELLO</span><h2>We’d love to<br>hear from you.</h2></div><div class="contact-details"><p><small>VISIT OUR STORE</small>Moti Bazar, Link Masjid Wali Gali,<br>Fateh Pur, Pakistan</p><p><small>CALL US</small><a href="tel:03011536251">0301 1536251</a><br><a href="tel:03067341386">0306 7341386</a></p><a class="button button-green" href="https://wa.me/923067341386" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></section>
+</main>
+<footer><a class="brand brand-footer" href="#"><span class="brand-mark">AK</span><span><strong>ALKAREEM</strong><small>MATCHING CENTRE</small></span></a><span>© <span id="year"></span> Alkareem Matching Centre. All rights reserved.</span><a href="#shop">Back to top ↑</a></footer>
+<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><h3>Your bag</h3><button id="cartClose" aria-label="Close">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is empty.</p></div><div class="drawer-foot"><div class="total-line"><span>Estimated total</span><strong id="cartTotal">Rs. 0</strong></div><button class="button button-green full" id="checkoutButton">Order on WhatsApp ↗</button><small>Final availability and delivery details will be confirmed by our team.</small></div></aside>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
