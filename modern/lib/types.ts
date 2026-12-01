@@ -1,0 +1,2 @@
+export type Product = { id:string; name:string; category:string; price:number; description:string; image_url:string|null; in_stock:boolean; created_at?:string; updated_at?:string };
+export type CartItem = Product & { quantity:number };
